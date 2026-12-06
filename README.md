@@ -9,8 +9,13 @@
 
 ## Usage
 
-```sh
+To run the first version of the calculator:
+```cmd
 .\1ST_CODE.exe
+```
+To run the updated version with cycle loop and exit check:
+```cmd
+.\2ND_CODE.exe
 ```
 
 ## Author
@@ -18,10 +23,3 @@
 👤 **Mykhailo Drozdov**
 
 * Github: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
-
-## Show your support
-
-Give a ⭐️ if this project helped you!
-
-***
-_This README was generated with ❤️ by [readme-md-generator](https://github.com/kefranabg/readme-md-generator)_
