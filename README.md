@@ -1,80 +1,71 @@
-# My First C Projects 👋
+<div align="center">
 
-> **Language:** C | **License:** [MIT](https://opensource.org)
+![banner](assets/banner.svg)
 
-Welcome to my repository where I collect all my programs and projects written while learning the C programming language!
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=FF3B5C&center=true&vCenter=true&width=620&lines=Learning+C+one+project+at+a+time;Calculators+%E2%86%92+Games+%E2%86%92+GUI+%E2%86%92+Embedded;Next+stop%3A+ESP32+%F0%9F%9A%80)](https://github.com/Mykhailo-Drozdov)
 
-## 📂 Repository Structure
+![Language](https://img.shields.io/badge/Language-C-ff3b5c?style=for-the-badge&logo=c&logoColor=white&labelColor=1a0a10)
+![Raylib](https://img.shields.io/badge/GUI-Raylib-ff3b5c?style=for-the-badge&labelColor=1a0a10)
+[![License](https://img.shields.io/badge/License-MIT-ff3b5c?style=for-the-badge&labelColor=1a0a10)](https://opensource.org)
+![Projects](https://img.shields.io/badge/Projects-10-ff3b5c?style=for-the-badge&labelColor=1a0a10)
 
-* **01ST_CODE.c** — The very first version of my terminal calculator
-* **02ND_CODE.c** — An updated, optimized version of the calculator with a loop cycle and advanced exit check
-* **03RD_CODE.c** — "Guess the number" mini-game with built-in input protection against character bugs
-* **04TH_CODE.c** — Wordle clone game ("Guess the word") with dictionary match, length verification, and misplaced letter notifications
-* **05TH_CODE.c** — First introduction to Data Structures (`struct`) in C, modeling a player profile (name, age, points)
-* **06TH_CODE(COMEBACK).c** — Returning to C after a 1-month break. A refurbished version of the calculator
-* **07TH_CODE.c** — An upgraded version of the "Guess the number" game with a limited number of tries, countdown mechanics, and a strict defeat condition
-* **08TH_CODE.c** — A Blackjack (21 points) card game featuring full deck initialization, fisher-yates shuffle emulation, continuous card drawing, smart Ace value reduction, and victory/bust verification
-* **09TH_CODE.c** — A fully functional GUI Calculator built using the **Raylib** library. Features custom button grids, dynamic input font scaling with string slicing, bracket expression isolation, operator precedence parsing via memory shifting (`memmove`/`memcpy`), and robust interface rendering
-* **10TH_CODE.c** — Practical implementation of Arrays of Structures (`struct`), modeling a smart home network with state handling (`PowerStatus`). Serves as a foundational bridge before transitioning to ESP32 microcontrollers
+</div>
 
+---
 
+## 🌸 About
+
+Welcome to my repository where I collect all the programs and projects written while learning the **C programming language**!
+
+```text
+$ ls ./projects
+01ST_CODE.c  02ND_CODE.c  03RD_CODE.c  04TH_CODE.c  05TH_CODE.c
+06TH_CODE(COMEBACK).c  07TH_CODE.c  08TH_CODE.c  09TH_CODE.c  10TH_CODE.c
+```
+
+## 🏮 Projects
+
+| # | File | What's inside | Run |
+|:-:|------|---------------|-----|
+| 01 | `01ST_CODE.c` | 🧮 First version of my terminal calculator | `01ST_CODE.exe` |
+| 02 | `02ND_CODE.c` | 🧮 Optimized calculator with a loop cycle and advanced exit check | `02ND_CODE.exe` |
+| 03 | `03RD_CODE.c` | 🎯 "Guess the number" mini-game with input protection against character bugs | `03RD_CODE.exe` |
+| 04 | `04TH_CODE.c` | 🔤 Wordle clone: dictionary match, length check, misplaced letter hints | `04TH_CODE.exe` |
+| 05 | `05TH_CODE.c` | 🧱 First look at `struct`: a player profile (name, age, points) | `05TH_CODE.exe` |
+| 06 | `06TH_CODE(COMEBACK).c` | 🔁 Comeback after a 1-month break: refurbished calculator | `06TH_CODE(COMEBACK).exe` |
+| 07 | `07TH_CODE.c` | ⏳ "Guess the number" v2: limited tries, countdown, strict defeat condition | `07TH_CODE.exe` |
+| 08 | `08TH_CODE.c` | 🃏 Blackjack: deck init, Fisher-Yates shuffle, smart Ace reduction, win/bust check | `08TH_CODE.exe` |
+| 09 | `09TH_CODE.c` | 🖥️ **Raylib** GUI calculator: button grid, dynamic font scaling, brackets, operator precedence (`memmove`/`memcpy`) | `09TH_CODE.exe` |
+| 10 | `10TH_CODE.c` | 🏠 Array of structs: smart home network with `PowerStatus`. A bridge to ESP32 | `10TH_CODE.exe` |
 
 ## 🚀 How to Run
 
-To run the first version of the calculator:
 ```cmd
+:: compile
+gcc 01ST_CODE.c -o 01ST_CODE
+
+:: run
 01ST_CODE.exe
 ```
 
-To run the updated version of the calculator:
-```cmd
-02ND_CODE.exe
-```
+> 💡 Replace the file name with any project from the table above.
+> Project **09** needs [Raylib](https://www.raylib.com) installed to compile.
 
-To run the "Guess the number" mini-game:
-```cmd
-03RD_CODE.exe
-```
+## 🗻 Roadmap
 
-To run the Wordle game:
-```cmd
-04TH_CODE.exe
-```
+- [x] Console apps and games
+- [x] Structs and arrays of structs
+- [x] GUI with Raylib
+- [ ] ESP32 microcontrollers
 
-To run the structures code:
-```cmd
-05TH_CODE.exe
-```
+---
 
-To run the refurbished calculator:
-```cmd
-06TH_CODE(COMEBACK).exe
-```
+<div align="center">
 
-To run the limited tries guessing game:
-```cmd
-07TH_CODE.exe
-```
+### 👤 Author
 
-To run the Blackjack card game:
-```cmd
-08TH_CODE.exe
-```
+**Mykhailo Drozdov** · [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
 
-To run the Raylib GUI calculator:
-```cmd
-09TH_CODE.exe
-```
+![footer](assets/footer.svg)
 
-To run the smart devices array code:
-```cmd
-10TH_CODE.exe
-```
-
-
-
-
-## 👤 Author
-
-* **Mykhailo Drozdov**
-* GitHub: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
+</div>
