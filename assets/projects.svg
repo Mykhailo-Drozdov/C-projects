@@ -1,6 +1,0 @@
-<svg xmlns="http://w3.org" width="220" height="40" viewBox="0 0 220 40">
-  <rect width="150" height="40" fill="#1a0a10"/>
-  <rect x="150" width="70" height="40" fill="#ff3b5c"/>
-  <text x="75" y="25" fill="#ffffff" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" letter-spacing="1">Projects</text>
-  <text x="185" y="25" fill="#ffffff" font-family="Verdana, Geneva, DejaVu Sans, sans-serif" font-size="18" font-weight="bold" text-anchor="middle">10</text>
-</svg>
