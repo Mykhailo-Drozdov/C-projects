@@ -30,4 +30,4 @@ To run the "Guess the number" mini-game:
 ## 👤 Author
 
 * **Mykhailo Drozdov**
-* GitHub: [@Mykhailo-Drozdov](https://github.com)
+* GitHub: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
