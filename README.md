@@ -11,6 +11,8 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **3RD_CODE.c** — "Guess the number" mini-game with built-in input protection against character bugs
 * **4TH_CODE.c** — Wordle clone game ("Guess the word") with dictionary match, length verification, and misplaced letter notifications
 * **5TH_CODE.c** — First introduction to Data Structures (`struct`) in C, modeling a player profile (name, age, points)
+* **6TH_CODE(COMEBACK).c** — Returning to C after a 1-month break. A refurbished version of the calculator
+
 
 ## 🚀 How to Run
 
@@ -38,6 +40,12 @@ For the structures code:
 ```cmd
 5TH_CODE.exe
 ```
+
+For the refurbished calculator:
+```cmd
+6TH_CODE(COMEBACK).exe
+```
+
 
 ## 👤 Author
 
