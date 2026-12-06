@@ -1,6 +1,6 @@
 <div align="center">
 
-![banner](assets/banner.svg)
+![banner](assets/banner.svg?v=2)
 
 ![Projects](https://img.shields.io/badge/Projects-10-ff3b5c?style=flat-square&labelColor=1a0a10)
 ![Raylib](https://img.shields.io/badge/GUI-Raylib-ff3b5c?style=flat-square&labelColor=1a0a10)
@@ -120,4 +120,4 @@ Replace the file name with any project from the list above. Project **09** requi
 
 **Mykhailo Drozdov** · [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
 
-![footer](assets/footer.svg)
+![footer](assets/footer.svg?v=2)
