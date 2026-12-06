@@ -3,8 +3,6 @@
 ![banner](assets/banner.svg?v=2)
 
 ![Projects](https://img.shields.io/badge/Projects-10-ff3b5c?style=flat-square&labelColor=1a0a10)
-![Raylib](https://img.shields.io/badge/GUI-Raylib-ff3b5c?style=flat-square&labelColor=1a0a10)
-
 </div>
 
 Welcome to my repository where I collect all my programs and projects written while learning the **C programming language**!
