@@ -14,6 +14,8 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **6TH_CODE(COMEBACK).c** — Returning to C after a 1-month break. A refurbished version of the calculator
 * **7TH_CODE.c** — An upgraded version of the "Guess the number" game with a limited number of tries, countdown mechanics, and a strict defeat condition
 * **8TH_CODE.c** — A Blackjack (21 points) card game featuring full deck initialization, fisher-yates shuffle emulation, continuous card drawing, smart Ace value reduction, and victory/bust verification
+* **9TH_CODE.c** — A fully functional GUI Calculator built using the **Raylib** library. Features custom button grids, dynamic input font scaling with string slicing, bracket expression isolation, operator precedence parsing via memory shifting (`memmove`/`memcpy`), and robust interface rendering
+
 
 
 ## 🚀 How to Run
@@ -56,6 +58,11 @@ To run the limited tries guessing game:
 To run the Blackjack card game:
 ```cmd
 8TH_CODE.exe
+```
+
+To run the Raylib GUI calculator:
+```cmd
+9TH_CODE.exe (Requires Raylib library linked to your compiler)
 ```
 
 
