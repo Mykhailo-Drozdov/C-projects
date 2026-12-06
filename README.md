@@ -12,6 +12,7 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **4TH_CODE.c** — Wordle clone game ("Guess the word") with dictionary match, length verification, and misplaced letter notifications
 * **5TH_CODE.c** — First introduction to Data Structures (`struct`) in C, modeling a player profile (name, age, points)
 * **6TH_CODE(COMEBACK).c** — Returning to C after a 1-month break. A refurbished version of the calculator
+* **7TH_CODE.c** — An upgraded version of the "Guess the number" game with a limited number of tries, countdown mechanics, and a strict defeat condition
 
 
 ## 🚀 How to Run
@@ -31,19 +32,24 @@ To run the "Guess the number" mini-game:
 3RD_CODE.exe
 ```
 
-For the Wordle game:
+To run the Wordle game:
 ```cmd
 4TH_CODE.exe
 ```
 
-For the structures code:
+To run the structures code:
 ```cmd
 5TH_CODE.exe
 ```
 
-For the refurbished calculator:
+To run the refurbished calculator:
 ```cmd
 6TH_CODE(COMEBACK).exe
+```
+
+To run the limited tries guessing game:
+```cmd
+7TH_CODE.exe
 ```
 
 
