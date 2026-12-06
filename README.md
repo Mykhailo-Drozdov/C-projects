@@ -28,7 +28,7 @@ To run the "Guess the number" mini-game:
 3RD_CODE.exe
 ```
 
-* For the Wordle game:
+For the Wordle game:
 ```cmd
 4TH_CODE.exe
 ```
