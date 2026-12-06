@@ -2,70 +2,122 @@
 
 ![banner](assets/banner.svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=FF3B5C&center=true&vCenter=true&width=620&lines=Learning+C+one+project+at+a+time;Calculators+%E2%86%92+Games+%E2%86%92+GUI+%E2%86%92+Embedded;Next+stop%3A+ESP32+%F0%9F%9A%80)](https://github.com/Mykhailo-Drozdov)
-
-![Language](https://img.shields.io/badge/Language-C-ff3b5c?style=for-the-badge&logo=c&logoColor=white&labelColor=1a0a10)
-![Raylib](https://img.shields.io/badge/GUI-Raylib-ff3b5c?style=for-the-badge&labelColor=1a0a10)
-[![License](https://img.shields.io/badge/License-MIT-ff3b5c?style=for-the-badge&labelColor=1a0a10)](https://opensource.org)
-![Projects](https://img.shields.io/badge/Projects-10-ff3b5c?style=for-the-badge&labelColor=1a0a10)
+![Projects](https://img.shields.io/badge/Projects-10-ff3b5c?style=flat-square&labelColor=1a0a10)
+![Raylib](https://img.shields.io/badge/GUI-Raylib-ff3b5c?style=flat-square&labelColor=1a0a10)
 
 </div>
 
----
+Welcome to my repository where I collect all my programs and projects written while learning the **C programming language**!
 
-## 🌸 About
+<br>
 
-Welcome to my repository where I collect all the programs and projects written while learning the **C programming language**!
+![Projects](assets/h-projects.svg)
 
-```text
-$ ls ./projects
-01ST_CODE.c  02ND_CODE.c  03RD_CODE.c  04TH_CODE.c  05TH_CODE.c
-06TH_CODE(COMEBACK).c  07TH_CODE.c  08TH_CODE.c  09TH_CODE.c  10TH_CODE.c
-```
+### 01 · First Calculator
+`01ST_CODE.c`
 
-## 🏮 Projects
-
-| # | File | What's inside | Run |
-|:-:|------|---------------|-----|
-| 01 | `01ST_CODE.c` | 🧮 First version of my terminal calculator | `01ST_CODE.exe` |
-| 02 | `02ND_CODE.c` | 🧮 Optimized calculator with a loop cycle and advanced exit check | `02ND_CODE.exe` |
-| 03 | `03RD_CODE.c` | 🎯 "Guess the number" mini-game with input protection against character bugs | `03RD_CODE.exe` |
-| 04 | `04TH_CODE.c` | 🔤 Wordle clone: dictionary match, length check, misplaced letter hints | `04TH_CODE.exe` |
-| 05 | `05TH_CODE.c` | 🧱 First look at `struct`: a player profile (name, age, points) | `05TH_CODE.exe` |
-| 06 | `06TH_CODE(COMEBACK).c` | 🔁 Comeback after a 1-month break: refurbished calculator | `06TH_CODE(COMEBACK).exe` |
-| 07 | `07TH_CODE.c` | ⏳ "Guess the number" v2: limited tries, countdown, strict defeat condition | `07TH_CODE.exe` |
-| 08 | `08TH_CODE.c` | 🃏 Blackjack: deck init, Fisher-Yates shuffle, smart Ace reduction, win/bust check | `08TH_CODE.exe` |
-| 09 | `09TH_CODE.c` | 🖥️ **Raylib** GUI calculator: button grid, dynamic font scaling, brackets, operator precedence (`memmove`/`memcpy`) | `09TH_CODE.exe` |
-| 10 | `10TH_CODE.c` | 🏠 Array of structs: smart home network with `PowerStatus`. A bridge to ESP32 | `10TH_CODE.exe` |
-
-## 🚀 How to Run
+The very first version of my terminal calculator.
 
 ```cmd
-:: compile
-gcc 01ST_CODE.c -o 01ST_CODE
-
-:: run
 01ST_CODE.exe
 ```
 
-> 💡 Replace the file name with any project from the table above.
-> Project **09** needs [Raylib](https://www.raylib.com) installed to compile.
+### 02 · Calculator v2
+`02ND_CODE.c`
 
-## 🗻 Roadmap
+An updated, optimized calculator with a loop cycle and advanced exit check.
 
-- [x] Console apps and games
-- [x] Structs and arrays of structs
-- [x] GUI with Raylib
-- [ ] ESP32 microcontrollers
+```cmd
+02ND_CODE.exe
+```
 
----
+### 03 · Guess the Number
+`03RD_CODE.c`
 
-<div align="center">
+"Guess the number" mini-game with built-in input protection against character bugs.
 
-### 👤 Author
+```cmd
+03RD_CODE.exe
+```
+
+### 04 · Wordle
+`04TH_CODE.c`
+
+Wordle clone ("Guess the word") with dictionary match, length verification and misplaced letter hints.
+
+```cmd
+04TH_CODE.exe
+```
+
+### 05 · Structures
+`05TH_CODE.c`
+
+First introduction to `struct` in C: a player profile with name, age and points.
+
+```cmd
+05TH_CODE.exe
+```
+
+### 06 · Calculator: Comeback
+`06TH_CODE(COMEBACK).c`
+
+Returning to C after a 1-month break. A refurbished version of the calculator.
+
+```cmd
+06TH_CODE(COMEBACK).exe
+```
+
+### 07 · Guess the Number v2
+`07TH_CODE.c`
+
+An upgraded version of the game with a limited number of tries, countdown mechanics and a strict defeat condition.
+
+```cmd
+07TH_CODE.exe
+```
+
+### 08 · Blackjack
+`08TH_CODE.c`
+
+Blackjack (21 points) with full deck initialization, Fisher-Yates shuffle, continuous card drawing, smart Ace value reduction and win/bust verification.
+
+```cmd
+08TH_CODE.exe
+```
+
+### 09 · GUI Calculator
+`09TH_CODE.c`
+
+A fully functional calculator built with **Raylib**: custom button grid, dynamic input font scaling, bracket expression isolation and operator precedence parsing via `memmove` / `memcpy`.
+
+```cmd
+09TH_CODE.exe
+```
+
+### 10 · Smart Home
+`10TH_CODE.c`
+
+Practical implementation of arrays of structures: a smart home network with state handling (`PowerStatus`).
+
+```cmd
+10TH_CODE.exe
+```
+
+<br>
+
+![Build and Run](assets/h-run.svg)
+
+```cmd
+gcc 01ST_CODE.c -o 01ST_CODE
+01ST_CODE.exe
+```
+
+Replace the file name with any project from the list above. Project **09** requires [Raylib](https://www.raylib.com) to compile.
+
+<br>
+
+![Author](assets/h-author.svg)
 
 **Mykhailo Drozdov** · [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
 
 ![footer](assets/footer.svg)
-
-</div>
