@@ -14,17 +14,17 @@ Welcome to my repository where I collect all my programs and projects written wh
 
 To run the first version of the calculator:
 ```cmd
-.\1ST_CODE.exe
+1ST_CODE.exe
 ```
 
 To run the updated version of the calculator:
 ```cmd
-.\2ND_CODE.exe
+2ND_CODE.exe
 ```
 
 To run the "Guess the number" mini-game:
 ```cmd
-.\3RD_CODE.exe
+3RD_CODE.exe
 ```
 
 ## 👤 Author
