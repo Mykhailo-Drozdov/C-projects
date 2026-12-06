@@ -13,6 +13,7 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **5TH_CODE.c** — First introduction to Data Structures (`struct`) in C, modeling a player profile (name, age, points)
 * **6TH_CODE(COMEBACK).c** — Returning to C after a 1-month break. A refurbished version of the calculator
 * **7TH_CODE.c** — An upgraded version of the "Guess the number" game with a limited number of tries, countdown mechanics, and a strict defeat condition
+* **8TH_CODE.c** — A Blackjack (21 points) card game featuring full deck initialization, fisher-yates shuffle emulation, continuous card drawing, smart Ace value reduction, and victory/bust verification
 
 
 ## 🚀 How to Run
@@ -51,6 +52,13 @@ To run the limited tries guessing game:
 ```cmd
 7TH_CODE.exe
 ```
+
+To run the Blackjack card game:
+```cmd
+8TH_CODE.exe
+```
+
+
 
 
 ## 👤 Author
