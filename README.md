@@ -62,7 +62,7 @@ To run the Blackjack card game:
 
 To run the Raylib GUI calculator:
 ```cmd
-9TH_CODE.exe (Requires Raylib library linked to your compiler)
+9TH_CODE.exe
 ```
 
 
