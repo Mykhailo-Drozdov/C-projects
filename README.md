@@ -10,6 +10,7 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **2ND_CODE.c** — An updated, optimized version of the calculator with a loop cycle and advanced exit check
 * **3RD_CODE.c** — "Guess the number" mini-game with built-in input protection against character bugs
 * **4TH_CODE.c** — Wordle clone game ("Guess the word") with dictionary match, length verification, and misplaced letter notifications
+* **5TH_CODE.c** — First introduction to Data Structures (`struct`) in C, modeling a player profile (name, age, points).
 
 ## 🚀 How to Run
 
@@ -33,7 +34,10 @@ For the Wordle game:
 4TH_CODE.exe
 ```
 
-
+For the structures code:
+```cmd
+5TH_CODE.exe
+```
 
 ## 👤 Author
 
