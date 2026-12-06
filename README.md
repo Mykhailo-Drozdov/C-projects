@@ -9,6 +9,7 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **1ST_CODE.c** — The very first version of my terminal calculator
 * **2ND_CODE.c** — An updated, optimized version of the calculator with a loop cycle and advanced exit check
 * **3RD_CODE.c** — "Guess the number" mini-game with built-in input protection against character bugs
+* **4TH_CODE.c** — Wordle clone game ("Guess the word") with dictionary match, length verification, and misplaced letter notifications
 
 ## 🚀 How to Run
 
@@ -26,6 +27,13 @@ To run the "Guess the number" mini-game:
 ```cmd
 3RD_CODE.exe
 ```
+
+* For the Wordle game:
+```cmd
+4TH_CODE.exe
+```
+
+
 
 ## 👤 Author
 
