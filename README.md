@@ -15,6 +15,7 @@ Welcome to my repository where I collect all my programs and projects written wh
 * **07TH_CODE.c** — An upgraded version of the "Guess the number" game with a limited number of tries, countdown mechanics, and a strict defeat condition
 * **08TH_CODE.c** — A Blackjack (21 points) card game featuring full deck initialization, fisher-yates shuffle emulation, continuous card drawing, smart Ace value reduction, and victory/bust verification
 * **09TH_CODE.c** — A fully functional GUI Calculator built using the **Raylib** library. Features custom button grids, dynamic input font scaling with string slicing, bracket expression isolation, operator precedence parsing via memory shifting (`memmove`/`memcpy`), and robust interface rendering
+* **10TH_CODE.c** — Practical implementation of Arrays of Structures (`struct`), modeling a smart home network with state handling (`PowerStatus`). Serves as a foundational bridge before transitioning to ESP32 microcontrollers
 
 
 
@@ -63,6 +64,11 @@ To run the Blackjack card game:
 To run the Raylib GUI calculator:
 ```cmd
 09TH_CODE.exe
+```
+
+To run the smart devices array code:
+```cmd
+10TH_CODE.exe
 ```
 
 
