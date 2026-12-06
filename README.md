@@ -1,26 +1,33 @@
-<h1 align="center">Welcome to c-calculator-in-terminal 👋</h1>
-<p>
-  <a href="https://opensource.org"
- target="_blank">
-    <img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-yellow.svg" />
-  </a>
-</p>
+# My First C Projects 👋
 
-> My very 1st C project , a basic terminal calculator
+> **Language:** C | **License:** [MIT](https://opensource.org)
 
-## Usage
+Welcome to my repository where I collect all my programs and projects written while learning the C programming language!
+
+## 📂 Repository Structure
+
+* **1ST_CODE.c** — The very first version of my terminal calculator
+* **2ND_CODE.c** — An updated, optimized version of the calculator with a loop cycle and advanced exit check
+* **3RD_CODE.c** — "Guess the number" mini-game with built-in input protection against character bugs
+
+## 🚀 How to Run
 
 To run the first version of the calculator:
 ```cmd
 .\1ST_CODE.exe
 ```
-To run the updated version with cycle loop and exit check:
+
+To run the updated version of the calculator:
 ```cmd
 .\2ND_CODE.exe
 ```
 
-## Author
+To run the "Guess the number" mini-game:
+```cmd
+.\3RD_CODE.exe
+```
 
-👤 **Mykhailo Drozdov**
+## 👤 Author
 
-* Github: [@Mykhailo-Drozdov](https://github.com/Mykhailo-Drozdov)
+* **Mykhailo Drozdov**
+* GitHub: [@Mykhailo-Drozdov](https://github.com)
