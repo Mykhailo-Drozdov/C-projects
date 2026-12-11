@@ -6,7 +6,7 @@
 
 </div>
 
-Welcome to my repository where I collect all my programs and projects written while learning the **C programming language**!
+Welcome to my repository where I collect all my programs and projects written while learning the **C programming language**
 
 <br>
 
